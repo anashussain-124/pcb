@@ -1,0 +1,9 @@
+Index,Comment/Value,Designator,Footprint,Description,LCSC Part Number,Manufacturer,Quantity
+1,0.1uF 1000V,"C1, C10, C2, C3, C4, C7, C8, C9",CAP_FF06,Alcon FF-06 0.1uF 1000VDC/440VAC Film Cap,C1362,Alcon,8
+2,6A10,"D1, D2, D3, D4",DIODE_6A,6A10 6A 1000V Rectifier Diode,C8324,MIC,4
+3,Fuse 5x20mm 1A Fast-Blow,F1,FUSE_HOLDER,5x20mm Fuse Holder with 1A 250V Glass Fuse,C20689,LITTELFUSE,1
+4,MOV-14D471K,MOV1,MOV_14D,MOV-14D471K Varistor 470V 4.5kA,C12914,Bourns,1
+5,100R 5W,"R1, R10, R2, R3, R4, R5, R6, R8, R9",RES_MEGA_5W,100R 5W Non-Inductive Metal Oxide Resistor,C437299,MEGA,9
+6,100R 10W,R7,RES_POWER_10W,MEGA 100R 10W Power Resistor,C28491,MEGA,1
+7,Screw Terminals,TB1,TERM_BLOCK_9P,9-Pos 10.16mm Screw Terminal Block,C47910,Phoenix Contact,1
+8,1.5KE400CA,TVS1,TVS_AXIAL,1.5KE400CA Bidirectional TVS Diode 400V 1500W,C26916,LITTELFUSE,1

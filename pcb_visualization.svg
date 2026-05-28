@@ -1,0 +1,742 @@
+<svg width="1890" height="600" viewBox="0 0 1890 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Blue film capacitor gradient -->
+    <linearGradient id="cap_grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4ea2e3"/>
+      <stop offset="30%" stop-color="#1e90ff"/>
+      <stop offset="70%" stop-color="#1876d2"/>
+      <stop offset="100%" stop-color="#0d47a1"/>
+    </linearGradient>
+    <!-- Resistor brown gradient -->
+    <linearGradient id="res_grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#c68a4c"/>
+      <stop offset="30%" stop-color="#a0522d"/>
+      <stop offset="70%" stop-color="#8b4513"/>
+      <stop offset="100%" stop-color="#5c2e0b"/>
+    </linearGradient>
+    <!-- Power resistor brown gradient -->
+    <linearGradient id="power_res_grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e08244"/>
+      <stop offset="30%" stop-color="#cd5c5c"/>
+      <stop offset="70%" stop-color="#a52a2a"/>
+      <stop offset="100%" stop-color="#800000"/>
+    </linearGradient>
+    <!-- Diode black gradient -->
+    <linearGradient id="diode_grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#555555"/>
+      <stop offset="30%" stop-color="#222222"/>
+      <stop offset="70%" stop-color="#111111"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+    <!-- Metal lead gradient -->
+    <linearGradient id="lead_grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="50%" stop-color="#cccccc"/>
+      <stop offset="100%" stop-color="#aaaaaa"/>
+    </linearGradient>
+    <!-- Terminal block green gradient -->
+    <linearGradient id="term_grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3c5e4d"/>
+      <stop offset="30%" stop-color="#2e8b57"/>
+      <stop offset="70%" stop-color="#225c3b"/>
+      <stop offset="100%" stop-color="#163a24"/>
+    </linearGradient>
+    <!-- MOV orange gradient -->
+    <linearGradient id="mov_grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffb74d"/>
+      <stop offset="50%" stop-color="#ff9800"/>
+      <stop offset="100%" stop-color="#f57c00"/>
+    </linearGradient>
+    <!-- Metal cap gradient -->
+    <linearGradient id="metal_grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e0e0e0"/>
+      <stop offset="50%" stop-color="#9e9e9e"/>
+      <stop offset="100%" stop-color="#757575"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { user-select: none; }
+  </style>
+  <!-- ========================================== -->
+  <!--     FRONT VIEW (TOP LAYER)         -->
+  <!-- ========================================== -->
+  <!-- Board Substrate -->
+  <rect x="0.00" y="0.00" width="900.00" height="600.00" fill="#1b382b" stroke="#254d3b" stroke-width="3.0" rx="18.0" ry="18.0"/>
+  <!-- F.Cu Copper Tracks -->
+  <path d="M 144.00,75.00 L 456.00,75.00" stroke="#ffd700" stroke-width="15.24" fill="none" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 144.00,75.00 L 108.00,75.00 L 18.00,165.00 L 18.00,510.00 L 48.00,540.00 L 206.16,540.00" stroke="#ffd700" stroke-width="15.24" fill="none" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 144.00,258.00 L 456.00,258.00" stroke="#ffd700" stroke-width="15.24" fill="none" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 144.00,345.00 L 144.00,258.00" stroke="#ffd700" stroke-width="15.24" fill="none" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 300.00,345.00 L 300.00,258.00" stroke="#ffd700" stroke-width="15.24" fill="none" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 456.00,345.00 L 456.00,258.00" stroke="#ffd700" stroke-width="15.24" fill="none" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 72.00,315.00 L 72.00,363.00 L 144.00,435.00" stroke="#ffd700" stroke-width="4.57" fill="none" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 228.00,315.00 L 228.00,363.00 L 300.00,435.00" stroke="#ffd700" stroke-width="4.57" fill="none" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 384.00,315.00 L 384.00,363.00 L 456.00,435.00" stroke="#ffd700" stroke-width="4.57" fill="none" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 571.92,540.00 L 571.92,480.00 L 583.92,468.00 L 849.00,468.00 L 849.00,157.50 L 828.00,157.50" stroke="#ff3333" stroke-width="4.57" fill="none" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 594.00,255.00 L 594.00,312.00 L 636.00,312.00 L 636.00,345.00" stroke="#ff5555" stroke-width="4.57" fill="none" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 630.00,0.00 L 708.00,0.00" stroke="#ff5555" stroke-width="4.57" fill="none" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 678.00,0.00 L 678.00,255.00" stroke="#ff5555" stroke-width="4.57" fill="none" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 678.00,255.00 L 678.00,312.00 L 720.00,312.00 L 720.00,345.00" stroke="#ff5555" stroke-width="4.57" fill="none" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 720.00,345.00 L 780.00,345.00" stroke="#ff5555" stroke-width="4.57" fill="none" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 708.00,97.50 L 708.00,0.00" stroke="#ff5555" stroke-width="4.57" fill="none" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 780.00,195.00 L 780.00,255.00" stroke="#ff7777" stroke-width="4.57" fill="none" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 636.00,255.00 L 594.00,213.00 L 534.00,213.00 L 534.00,510.00 L 510.96,533.04 L 510.96,540.00" stroke="#ff8c00" stroke-width="15.24" fill="none" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 540.00,432.00 L 639.00,432.00" stroke="#ff8c00" stroke-width="15.24" fill="none" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 594.00,345.00 L 621.00,372.00 L 651.00,372.00 L 678.00,345.00" stroke="#1e90ff" stroke-width="15.24" fill="none" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- F.Cu Copper Pads -->
+  <circle cx="144.00" cy="165.00" r="9.00" fill="#d4af37" stroke="#ffd700" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="144.00" cy="75.00" r="9.00" fill="#d4af37" stroke="#ffd700" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="300.00" cy="165.00" r="9.00" fill="#d4af37" stroke="#ffd700" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="300.00" cy="75.00" r="9.00" fill="#d4af37" stroke="#ffd700" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="456.00" cy="165.00" r="9.00" fill="#d4af37" stroke="#ffd700" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="456.00" cy="75.00" r="9.00" fill="#d4af37" stroke="#ffd700" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="780.00" cy="255.00" r="9.00" fill="#d4af37" stroke="#ff7777" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="780.00" cy="345.00" r="9.00" fill="#d4af37" stroke="#ff5555" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="144.00" cy="435.00" r="9.00" fill="#d4af37" stroke="#ffd700" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="144.00" cy="345.00" r="9.00" fill="#d4af37" stroke="#ffd700" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="300.00" cy="435.00" r="9.00" fill="#d4af37" stroke="#ffd700" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="300.00" cy="345.00" r="9.00" fill="#d4af37" stroke="#ffd700" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="456.00" cy="435.00" r="9.00" fill="#d4af37" stroke="#ffd700" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="456.00" cy="345.00" r="9.00" fill="#d4af37" stroke="#ffd700" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="669.00" cy="504.00" r="9.00" fill="#d4af37" stroke="#1e90ff" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="759.00" cy="504.00" r="9.00" fill="#d4af37" stroke="#32cd32" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="72.00" cy="195.00" r="9.00" fill="#d4af37" stroke="#ff3333" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="72.00" cy="45.00" r="9.00" fill="#d4af37" stroke="#ffd700" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="228.00" cy="195.00" r="9.00" fill="#d4af37" stroke="#ff3333" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="228.00" cy="45.00" r="9.00" fill="#d4af37" stroke="#ffd700" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="384.00" cy="195.00" r="9.00" fill="#d4af37" stroke="#ff3333" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="384.00" cy="45.00" r="9.00" fill="#d4af37" stroke="#ffd700" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="780.00" cy="195.00" r="9.00" fill="#d4af37" stroke="#ff7777" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="780.00" cy="45.00" r="9.00" fill="#d4af37" stroke="#ff5555" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="870.00" cy="375.00" r="9.00" fill="#d4af37" stroke="#1e90ff" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="870.00" cy="225.00" r="9.00" fill="#d4af37" stroke="#ff8c00" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="639.00" cy="432.00" r="9.00" fill="#d4af37" stroke="#ff8c00" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="789.00" cy="432.00" r="9.00" fill="#d4af37" stroke="#32cd32" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="72.00" cy="465.00" r="9.00" fill="#d4af37" stroke="#ff3333" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="72.00" cy="315.00" r="9.00" fill="#d4af37" stroke="#ffd700" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="228.00" cy="465.00" r="9.00" fill="#d4af37" stroke="#ff3333" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="228.00" cy="315.00" r="9.00" fill="#d4af37" stroke="#ffd700" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="384.00" cy="465.00" r="9.00" fill="#d4af37" stroke="#ff3333" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="384.00" cy="315.00" r="9.00" fill="#d4af37" stroke="#ffd700" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="630.00" cy="180.00" r="10.50" fill="#d4af37" stroke="#ff3333" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="630.00" cy="0.00" r="10.50" fill="#d4af37" stroke="#ff5555" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="594.00" cy="345.00" r="9.00" fill="#d4af37" stroke="#1e90ff" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="594.00" cy="255.00" r="9.00" fill="#d4af37" stroke="#ff5555" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="636.00" cy="345.00" r="9.00" fill="#d4af37" stroke="#ff5555" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="636.00" cy="255.00" r="9.00" fill="#d4af37" stroke="#ff8c00" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="678.00" cy="345.00" r="9.00" fill="#d4af37" stroke="#1e90ff" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="678.00" cy="255.00" r="9.00" fill="#d4af37" stroke="#ff5555" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="720.00" cy="345.00" r="9.00" fill="#d4af37" stroke="#ff5555" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="720.00" cy="255.00" r="9.00" fill="#d4af37" stroke="#ff8c00" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="828.00" cy="157.50" r="10.50" fill="#d4af37" stroke="#ff3333" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="828.00" cy="22.50" r="10.50" fill="#d4af37" stroke="#ff5555" stroke-width="1.5" opacity="0.95"/>
+  <rect x="194.76" y="528.60" width="22.80" height="22.80" fill="#d4af37" stroke="#ffd700" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="267.12" cy="540.00" r="11.40" fill="#d4af37" stroke="#ff3333" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="328.08" cy="540.00" r="11.40" fill="#d4af37" stroke="#ff3333" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="389.04" cy="540.00" r="11.40" fill="#d4af37" stroke="#ff3333" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="450.00" cy="540.00" r="11.40" fill="#d4af37" stroke="#ffd700" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="510.96" cy="540.00" r="11.40" fill="#d4af37" stroke="#ff8c00" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="571.92" cy="540.00" r="11.40" fill="#d4af37" stroke="#ff3333" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="632.88" cy="540.00" r="11.40" fill="#d4af37" stroke="#ff3333" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="693.84" cy="540.00" r="11.40" fill="#d4af37" stroke="#1e90ff" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="708.00" cy="142.50" r="7.20" fill="#d4af37" stroke="#ff5555" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="708.00" cy="97.50" r="7.20" fill="#d4af37" stroke="#ff5555" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="828.00" cy="345.00" r="9.00" fill="#d4af37" stroke="#1e90ff" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="828.00" cy="255.00" r="9.00" fill="#d4af37" stroke="#ff8c00" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="30.00" cy="570.00" r="12.60" fill="#d4af37" stroke="#888888" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="870.00" cy="570.00" r="12.60" fill="#d4af37" stroke="#888888" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="30.00" cy="30.00" r="12.60" fill="#d4af37" stroke="#888888" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="870.00" cy="30.00" r="12.60" fill="#d4af37" stroke="#888888" stroke-width="1.5" opacity="0.95"/>
+  <!-- F.Cu Silkscreen -->
+  <rect x="3.00" y="3.00" width="894.00" height="594.00" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.7"/>
+  <path d="M 183.00,174.00 L 183.00,66.00 L 105.00,66.00 L 105.00,174.00 Z" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.8"/>
+  <text x="144.00" y="122.00" fill="#ffffff" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 144.0 122.0)">C1</text>
+  <path d="M 339.00,174.00 L 339.00,66.00 L 261.00,66.00 L 261.00,174.00 Z" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.8"/>
+  <text x="300.00" y="122.00" fill="#ffffff" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 300.0 122.0)">C2</text>
+  <path d="M 495.00,174.00 L 495.00,66.00 L 417.00,66.00 L 417.00,174.00 Z" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.8"/>
+  <text x="456.00" y="122.00" fill="#ffffff" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 456.0 122.0)">C3</text>
+  <path d="M 741.00,246.00 L 741.00,354.00 L 819.00,354.00 L 819.00,246.00 Z" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.8"/>
+  <text x="780.00" y="302.00" fill="#ffffff" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-270 780.0 302.0)">C4</text>
+  <path d="M 183.00,444.00 L 183.00,336.00 L 105.00,336.00 L 105.00,444.00 Z" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.8"/>
+  <text x="144.00" y="392.00" fill="#ffffff" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 144.0 392.0)">C7</text>
+  <path d="M 339.00,444.00 L 339.00,336.00 L 261.00,336.00 L 261.00,444.00 Z" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.8"/>
+  <text x="300.00" y="392.00" fill="#ffffff" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 300.0 392.0)">C8</text>
+  <path d="M 495.00,444.00 L 495.00,336.00 L 417.00,336.00 L 417.00,444.00 Z" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.8"/>
+  <text x="456.00" y="392.00" fill="#ffffff" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 456.0 392.0)">C9</text>
+  <path d="M 660.00,543.00 L 768.00,543.00 L 768.00,465.00 L 660.00,465.00 Z" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.8"/>
+  <text x="714.00" y="506.00" fill="#ffffff" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95">C10</text>
+  <path d="M 91.50,180.00 L 91.50,60.00 L 52.50,60.00 L 52.50,180.00 Z" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.8"/>
+  <text x="72.00" y="122.00" fill="#ffffff" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 72.0 122.0)">R1</text>
+  <path d="M 247.50,180.00 L 247.50,60.00 L 208.50,60.00 L 208.50,180.00 Z" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.8"/>
+  <text x="228.00" y="122.00" fill="#ffffff" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 228.0 122.0)">R2</text>
+  <path d="M 403.50,180.00 L 403.50,60.00 L 364.50,60.00 L 364.50,180.00 Z" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.8"/>
+  <text x="384.00" y="122.00" fill="#ffffff" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 384.0 122.0)">R3</text>
+  <path d="M 799.50,180.00 L 799.50,60.00 L 760.50,60.00 L 760.50,180.00 Z" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.8"/>
+  <text x="780.00" y="122.00" fill="#ffffff" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 780.0 122.0)">R4</text>
+  <path d="M 889.50,360.00 L 889.50,240.00 L 850.50,240.00 L 850.50,360.00 Z" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.8"/>
+  <text x="870.00" y="302.00" fill="#ffffff" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 870.0 302.0)">R5</text>
+  <path d="M 654.00,451.50 L 774.00,451.50 L 774.00,412.50 L 654.00,412.50 Z" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.8"/>
+  <text x="714.00" y="434.00" fill="#ffffff" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95">R6</text>
+  <path d="M 91.50,450.00 L 91.50,330.00 L 52.50,330.00 L 52.50,450.00 Z" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.8"/>
+  <text x="72.00" y="392.00" fill="#ffffff" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 72.0 392.0)">R8</text>
+  <path d="M 247.50,450.00 L 247.50,330.00 L 208.50,330.00 L 208.50,450.00 Z" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.8"/>
+  <text x="228.00" y="392.00" fill="#ffffff" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 228.0 392.0)">R9</text>
+  <path d="M 403.50,450.00 L 403.50,330.00 L 364.50,330.00 L 364.50,450.00 Z" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.8"/>
+  <text x="384.00" y="392.00" fill="#ffffff" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 384.0 392.0)">R10</text>
+  <path d="M 657.00,165.00 L 657.00,15.00 L 603.00,15.00 L 603.00,165.00 Z" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.8"/>
+  <text x="630.00" y="92.00" fill="#ffffff" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 630.0 92.0)">R7</text>
+  <path d="M 612.00,330.00 L 612.00,270.00 L 576.00,270.00 L 576.00,330.00 Z" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.8"/>
+  <line x1="612.00" y1="282.00" x2="576.00" y2="282.00" stroke="#ffffff" stroke-width="1.5" opacity="0.9"/>
+  <text x="594.00" y="302.00" fill="#ffffff" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 594.0 302.0)">D1</text>
+  <path d="M 654.00,330.00 L 654.00,270.00 L 618.00,270.00 L 618.00,330.00 Z" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.8"/>
+  <line x1="654.00" y1="282.00" x2="618.00" y2="282.00" stroke="#ffffff" stroke-width="1.5" opacity="0.9"/>
+  <text x="636.00" y="302.00" fill="#ffffff" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 636.0 302.0)">D2</text>
+  <path d="M 696.00,330.00 L 696.00,270.00 L 660.00,270.00 L 660.00,330.00 Z" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.8"/>
+  <line x1="696.00" y1="282.00" x2="660.00" y2="282.00" stroke="#ffffff" stroke-width="1.5" opacity="0.9"/>
+  <text x="678.00" y="302.00" fill="#ffffff" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 678.0 302.0)">D3</text>
+  <path d="M 738.00,330.00 L 738.00,270.00 L 702.00,270.00 L 702.00,330.00 Z" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.8"/>
+  <line x1="738.00" y1="282.00" x2="702.00" y2="282.00" stroke="#ffffff" stroke-width="1.5" opacity="0.9"/>
+  <text x="720.00" y="302.00" fill="#ffffff" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 720.0 302.0)">D4</text>
+  <path d="M 855.00,165.00 L 855.00,15.00 L 801.00,15.00 L 801.00,165.00 Z" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.8"/>
+  <text x="828.00" y="92.00" fill="#ffffff" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 828.0 92.0)">F1</text>
+  <path d="M 165.00,576.00 L 735.00,576.00 L 735.00,504.00 L 165.00,504.00 Z" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.8"/>
+  <text x="450.00" y="542.00" fill="#ffffff" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95">TB1</text>
+  <path d="M 723.00,168.00 L 723.00,72.00 L 693.00,72.00 L 693.00,168.00 Z" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.8"/>
+  <text x="708.00" y="122.00" fill="#ffffff" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 708.0 122.0)">MOV1</text>
+  <path d="M 846.00,330.00 L 846.00,270.00 L 810.00,270.00 L 810.00,330.00 Z" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.8"/>
+  <text x="828.00" y="302.00" fill="#ffffff" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 828.0 302.0)">TVS1</text>
+  <text x="206.16" y="504.00" fill="#ffffff" font-family="Arial, sans-serif" font-size="7.0" font-weight="bold" text-anchor="middle" opacity="0.9">A</text>
+  <text x="267.12" y="504.00" fill="#ffffff" font-family="Arial, sans-serif" font-size="7.0" font-weight="bold" text-anchor="middle" opacity="0.9">R</text>
+  <text x="328.08" y="504.00" fill="#ffffff" font-family="Arial, sans-serif" font-size="7.0" font-weight="bold" text-anchor="middle" opacity="0.9">Y</text>
+  <text x="389.04" y="504.00" fill="#ffffff" font-family="Arial, sans-serif" font-size="7.0" font-weight="bold" text-anchor="middle" opacity="0.9">B</text>
+  <text x="450.00" y="504.00" fill="#ffffff" font-family="Arial, sans-serif" font-size="7.0" font-weight="bold" text-anchor="middle" opacity="0.9">AA</text>
+  <text x="510.96" y="504.00" fill="#ffffff" font-family="Arial, sans-serif" font-size="7.0" font-weight="bold" text-anchor="middle" opacity="0.9">F</text>
+  <text x="571.92" y="504.00" fill="#ffffff" font-family="Arial, sans-serif" font-size="7.0" font-weight="bold" text-anchor="middle" opacity="0.9">L</text>
+  <text x="632.88" y="504.00" fill="#ffffff" font-family="Arial, sans-serif" font-size="7.0" font-weight="bold" text-anchor="middle" opacity="0.9">N</text>
+  <text x="693.84" y="504.00" fill="#ffffff" font-family="Arial, sans-serif" font-size="7.0" font-weight="bold" text-anchor="middle" opacity="0.9">FF</text>
+  <!-- F.Cu Drill Holes -->
+  <circle cx="30.00" cy="570.00" r="9.60" fill="#000000" stroke="#cccccc" stroke-width="0.5"/>
+  <circle cx="870.00" cy="570.00" r="9.60" fill="#000000" stroke="#cccccc" stroke-width="0.5"/>
+  <circle cx="30.00" cy="30.00" r="9.60" fill="#000000" stroke="#cccccc" stroke-width="0.5"/>
+  <circle cx="870.00" cy="30.00" r="9.60" fill="#000000" stroke="#cccccc" stroke-width="0.5"/>
+  <circle cx="144.00" cy="165.00" r="3.60" fill="#000000"/>
+  <circle cx="144.00" cy="75.00" r="3.60" fill="#000000"/>
+  <circle cx="300.00" cy="165.00" r="3.60" fill="#000000"/>
+  <circle cx="300.00" cy="75.00" r="3.60" fill="#000000"/>
+  <circle cx="456.00" cy="165.00" r="3.60" fill="#000000"/>
+  <circle cx="456.00" cy="75.00" r="3.60" fill="#000000"/>
+  <circle cx="780.00" cy="255.00" r="3.60" fill="#000000"/>
+  <circle cx="780.00" cy="345.00" r="3.60" fill="#000000"/>
+  <circle cx="144.00" cy="435.00" r="3.60" fill="#000000"/>
+  <circle cx="144.00" cy="345.00" r="3.60" fill="#000000"/>
+  <circle cx="300.00" cy="435.00" r="3.60" fill="#000000"/>
+  <circle cx="300.00" cy="345.00" r="3.60" fill="#000000"/>
+  <circle cx="456.00" cy="435.00" r="3.60" fill="#000000"/>
+  <circle cx="456.00" cy="345.00" r="3.60" fill="#000000"/>
+  <circle cx="669.00" cy="504.00" r="3.60" fill="#000000"/>
+  <circle cx="759.00" cy="504.00" r="3.60" fill="#000000"/>
+  <circle cx="72.00" cy="195.00" r="3.60" fill="#000000"/>
+  <circle cx="72.00" cy="45.00" r="3.60" fill="#000000"/>
+  <circle cx="228.00" cy="195.00" r="3.60" fill="#000000"/>
+  <circle cx="228.00" cy="45.00" r="3.60" fill="#000000"/>
+  <circle cx="384.00" cy="195.00" r="3.60" fill="#000000"/>
+  <circle cx="384.00" cy="45.00" r="3.60" fill="#000000"/>
+  <circle cx="780.00" cy="195.00" r="3.60" fill="#000000"/>
+  <circle cx="780.00" cy="45.00" r="3.60" fill="#000000"/>
+  <circle cx="870.00" cy="375.00" r="3.60" fill="#000000"/>
+  <circle cx="870.00" cy="225.00" r="3.60" fill="#000000"/>
+  <circle cx="639.00" cy="432.00" r="3.60" fill="#000000"/>
+  <circle cx="789.00" cy="432.00" r="3.60" fill="#000000"/>
+  <circle cx="72.00" cy="465.00" r="3.60" fill="#000000"/>
+  <circle cx="72.00" cy="315.00" r="3.60" fill="#000000"/>
+  <circle cx="228.00" cy="465.00" r="3.60" fill="#000000"/>
+  <circle cx="228.00" cy="315.00" r="3.60" fill="#000000"/>
+  <circle cx="384.00" cy="465.00" r="3.60" fill="#000000"/>
+  <circle cx="384.00" cy="315.00" r="3.60" fill="#000000"/>
+  <circle cx="630.00" cy="180.00" r="4.20" fill="#000000"/>
+  <circle cx="630.00" cy="0.00" r="4.20" fill="#000000"/>
+  <circle cx="594.00" cy="345.00" r="3.60" fill="#000000"/>
+  <circle cx="594.00" cy="255.00" r="3.60" fill="#000000"/>
+  <circle cx="636.00" cy="345.00" r="3.60" fill="#000000"/>
+  <circle cx="636.00" cy="255.00" r="3.60" fill="#000000"/>
+  <circle cx="678.00" cy="345.00" r="3.60" fill="#000000"/>
+  <circle cx="678.00" cy="255.00" r="3.60" fill="#000000"/>
+  <circle cx="720.00" cy="345.00" r="3.60" fill="#000000"/>
+  <circle cx="720.00" cy="255.00" r="3.60" fill="#000000"/>
+  <circle cx="828.00" cy="157.50" r="4.50" fill="#000000"/>
+  <circle cx="828.00" cy="22.50" r="4.50" fill="#000000"/>
+  <circle cx="206.16" cy="540.00" r="4.80" fill="#000000"/>
+  <circle cx="267.12" cy="540.00" r="4.80" fill="#000000"/>
+  <circle cx="328.08" cy="540.00" r="4.80" fill="#000000"/>
+  <circle cx="389.04" cy="540.00" r="4.80" fill="#000000"/>
+  <circle cx="450.00" cy="540.00" r="4.80" fill="#000000"/>
+  <circle cx="510.96" cy="540.00" r="4.80" fill="#000000"/>
+  <circle cx="571.92" cy="540.00" r="4.80" fill="#000000"/>
+  <circle cx="632.88" cy="540.00" r="4.80" fill="#000000"/>
+  <circle cx="693.84" cy="540.00" r="4.80" fill="#000000"/>
+  <circle cx="708.00" cy="142.50" r="3.00" fill="#000000"/>
+  <circle cx="708.00" cy="97.50" r="3.00" fill="#000000"/>
+  <circle cx="828.00" cy="345.00" r="3.60" fill="#000000"/>
+  <circle cx="828.00" cy="255.00" r="3.60" fill="#000000"/>
+  <!-- ========================================== -->
+  <!--     Populated Components Layer     -->
+  <!-- ========================================== -->
+  <g transform="translate(144.00,120.00) rotate(-90) scale(6.0)">
+    <line x1="-7.5" y1="0" x2="-6.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.8" stroke-linecap="round"/>
+    <line x1="7.5" y1="0" x2="6.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.8" stroke-linecap="round"/>
+    <rect x="-6.5" y="-4.5" width="13.0" height="9.0" rx="1.5" ry="1.5" fill="url(#cap_grad)" stroke="#0d47a1" stroke-width="0.2"/>
+    <rect x="-5.5" y="-4.5" width="1.5" height="9.0" fill="#ffffff" opacity="0.4"/>
+    <text x="0" y="1.0" fill="#ffffff" font-family="Arial, sans-serif" font-size="2.0" font-weight="bold" text-anchor="middle" opacity="0.95">0.1µF</text>
+  </g>
+  <g transform="translate(300.00,120.00) rotate(-90) scale(6.0)">
+    <line x1="-7.5" y1="0" x2="-6.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.8" stroke-linecap="round"/>
+    <line x1="7.5" y1="0" x2="6.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.8" stroke-linecap="round"/>
+    <rect x="-6.5" y="-4.5" width="13.0" height="9.0" rx="1.5" ry="1.5" fill="url(#cap_grad)" stroke="#0d47a1" stroke-width="0.2"/>
+    <rect x="-5.5" y="-4.5" width="1.5" height="9.0" fill="#ffffff" opacity="0.4"/>
+    <text x="0" y="1.0" fill="#ffffff" font-family="Arial, sans-serif" font-size="2.0" font-weight="bold" text-anchor="middle" opacity="0.95">0.1µF</text>
+  </g>
+  <g transform="translate(456.00,120.00) rotate(-90) scale(6.0)">
+    <line x1="-7.5" y1="0" x2="-6.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.8" stroke-linecap="round"/>
+    <line x1="7.5" y1="0" x2="6.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.8" stroke-linecap="round"/>
+    <rect x="-6.5" y="-4.5" width="13.0" height="9.0" rx="1.5" ry="1.5" fill="url(#cap_grad)" stroke="#0d47a1" stroke-width="0.2"/>
+    <rect x="-5.5" y="-4.5" width="1.5" height="9.0" fill="#ffffff" opacity="0.4"/>
+    <text x="0" y="1.0" fill="#ffffff" font-family="Arial, sans-serif" font-size="2.0" font-weight="bold" text-anchor="middle" opacity="0.95">0.1µF</text>
+  </g>
+  <g transform="translate(780.00,300.00) rotate(-270) scale(6.0)">
+    <line x1="-7.5" y1="0" x2="-6.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.8" stroke-linecap="round"/>
+    <line x1="7.5" y1="0" x2="6.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.8" stroke-linecap="round"/>
+    <rect x="-6.5" y="-4.5" width="13.0" height="9.0" rx="1.5" ry="1.5" fill="url(#cap_grad)" stroke="#0d47a1" stroke-width="0.2"/>
+    <rect x="-5.5" y="-4.5" width="1.5" height="9.0" fill="#ffffff" opacity="0.4"/>
+    <text x="0" y="1.0" fill="#ffffff" font-family="Arial, sans-serif" font-size="2.0" font-weight="bold" text-anchor="middle" opacity="0.95">0.1µF</text>
+  </g>
+  <g transform="translate(144.00,390.00) rotate(-90) scale(6.0)">
+    <line x1="-7.5" y1="0" x2="-6.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.8" stroke-linecap="round"/>
+    <line x1="7.5" y1="0" x2="6.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.8" stroke-linecap="round"/>
+    <rect x="-6.5" y="-4.5" width="13.0" height="9.0" rx="1.5" ry="1.5" fill="url(#cap_grad)" stroke="#0d47a1" stroke-width="0.2"/>
+    <rect x="-5.5" y="-4.5" width="1.5" height="9.0" fill="#ffffff" opacity="0.4"/>
+    <text x="0" y="1.0" fill="#ffffff" font-family="Arial, sans-serif" font-size="2.0" font-weight="bold" text-anchor="middle" opacity="0.95">0.1µF</text>
+  </g>
+  <g transform="translate(300.00,390.00) rotate(-90) scale(6.0)">
+    <line x1="-7.5" y1="0" x2="-6.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.8" stroke-linecap="round"/>
+    <line x1="7.5" y1="0" x2="6.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.8" stroke-linecap="round"/>
+    <rect x="-6.5" y="-4.5" width="13.0" height="9.0" rx="1.5" ry="1.5" fill="url(#cap_grad)" stroke="#0d47a1" stroke-width="0.2"/>
+    <rect x="-5.5" y="-4.5" width="1.5" height="9.0" fill="#ffffff" opacity="0.4"/>
+    <text x="0" y="1.0" fill="#ffffff" font-family="Arial, sans-serif" font-size="2.0" font-weight="bold" text-anchor="middle" opacity="0.95">0.1µF</text>
+  </g>
+  <g transform="translate(456.00,390.00) rotate(-90) scale(6.0)">
+    <line x1="-7.5" y1="0" x2="-6.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.8" stroke-linecap="round"/>
+    <line x1="7.5" y1="0" x2="6.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.8" stroke-linecap="round"/>
+    <rect x="-6.5" y="-4.5" width="13.0" height="9.0" rx="1.5" ry="1.5" fill="url(#cap_grad)" stroke="#0d47a1" stroke-width="0.2"/>
+    <rect x="-5.5" y="-4.5" width="1.5" height="9.0" fill="#ffffff" opacity="0.4"/>
+    <text x="0" y="1.0" fill="#ffffff" font-family="Arial, sans-serif" font-size="2.0" font-weight="bold" text-anchor="middle" opacity="0.95">0.1µF</text>
+  </g>
+  <g transform="translate(714.00,504.00) rotate(0) scale(6.0)">
+    <line x1="-7.5" y1="0" x2="-6.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.8" stroke-linecap="round"/>
+    <line x1="7.5" y1="0" x2="6.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.8" stroke-linecap="round"/>
+    <rect x="-6.5" y="-4.5" width="13.0" height="9.0" rx="1.5" ry="1.5" fill="url(#cap_grad)" stroke="#0d47a1" stroke-width="0.2"/>
+    <rect x="-5.5" y="-4.5" width="1.5" height="9.0" fill="#ffffff" opacity="0.4"/>
+    <text x="0" y="1.0" fill="#ffffff" font-family="Arial, sans-serif" font-size="2.0" font-weight="bold" text-anchor="middle" opacity="0.95">0.1µF</text>
+  </g>
+  <g transform="translate(72.00,120.00) rotate(-90) scale(6.0)">
+    <line x1="-12.5" y1="0" x2="-8.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.6" stroke-linecap="round"/>
+    <line x1="12.5" y1="0" x2="8.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.6" stroke-linecap="round"/>
+    <rect x="-8.0" y="-2.5" width="16.0" height="5.0" rx="1.0" ry="1.0" fill="url(#res_grad)" stroke="#5c2e0b" stroke-width="0.2"/>
+    <rect x="-5.0" y="-2.5" width="0.8" height="5.0" fill="#4e2c0e"/>
+    <rect x="-3.0" y="-2.5" width="0.8" height="5.0" fill="#000000"/>
+    <rect x="-1.0" y="-2.5" width="0.8" height="5.0" fill="#4e2c0e"/>
+    <rect x="3.0" y="-2.5" width="0.8" height="5.0" fill="#ffd700"/>
+    <text x="0" y="0.8" fill="#ffffff" font-family="Arial, sans-serif" font-size="1.8" font-weight="bold" text-anchor="middle" opacity="0.8">100E</text>
+  </g>
+  <g transform="translate(228.00,120.00) rotate(-90) scale(6.0)">
+    <line x1="-12.5" y1="0" x2="-8.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.6" stroke-linecap="round"/>
+    <line x1="12.5" y1="0" x2="8.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.6" stroke-linecap="round"/>
+    <rect x="-8.0" y="-2.5" width="16.0" height="5.0" rx="1.0" ry="1.0" fill="url(#res_grad)" stroke="#5c2e0b" stroke-width="0.2"/>
+    <rect x="-5.0" y="-2.5" width="0.8" height="5.0" fill="#4e2c0e"/>
+    <rect x="-3.0" y="-2.5" width="0.8" height="5.0" fill="#000000"/>
+    <rect x="-1.0" y="-2.5" width="0.8" height="5.0" fill="#4e2c0e"/>
+    <rect x="3.0" y="-2.5" width="0.8" height="5.0" fill="#ffd700"/>
+    <text x="0" y="0.8" fill="#ffffff" font-family="Arial, sans-serif" font-size="1.8" font-weight="bold" text-anchor="middle" opacity="0.8">100E</text>
+  </g>
+  <g transform="translate(384.00,120.00) rotate(-90) scale(6.0)">
+    <line x1="-12.5" y1="0" x2="-8.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.6" stroke-linecap="round"/>
+    <line x1="12.5" y1="0" x2="8.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.6" stroke-linecap="round"/>
+    <rect x="-8.0" y="-2.5" width="16.0" height="5.0" rx="1.0" ry="1.0" fill="url(#res_grad)" stroke="#5c2e0b" stroke-width="0.2"/>
+    <rect x="-5.0" y="-2.5" width="0.8" height="5.0" fill="#4e2c0e"/>
+    <rect x="-3.0" y="-2.5" width="0.8" height="5.0" fill="#000000"/>
+    <rect x="-1.0" y="-2.5" width="0.8" height="5.0" fill="#4e2c0e"/>
+    <rect x="3.0" y="-2.5" width="0.8" height="5.0" fill="#ffd700"/>
+    <text x="0" y="0.8" fill="#ffffff" font-family="Arial, sans-serif" font-size="1.8" font-weight="bold" text-anchor="middle" opacity="0.8">100E</text>
+  </g>
+  <g transform="translate(780.00,120.00) rotate(-90) scale(6.0)">
+    <line x1="-12.5" y1="0" x2="-8.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.6" stroke-linecap="round"/>
+    <line x1="12.5" y1="0" x2="8.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.6" stroke-linecap="round"/>
+    <rect x="-8.0" y="-2.5" width="16.0" height="5.0" rx="1.0" ry="1.0" fill="url(#res_grad)" stroke="#5c2e0b" stroke-width="0.2"/>
+    <rect x="-5.0" y="-2.5" width="0.8" height="5.0" fill="#4e2c0e"/>
+    <rect x="-3.0" y="-2.5" width="0.8" height="5.0" fill="#000000"/>
+    <rect x="-1.0" y="-2.5" width="0.8" height="5.0" fill="#4e2c0e"/>
+    <rect x="3.0" y="-2.5" width="0.8" height="5.0" fill="#ffd700"/>
+    <text x="0" y="0.8" fill="#ffffff" font-family="Arial, sans-serif" font-size="1.8" font-weight="bold" text-anchor="middle" opacity="0.8">100E</text>
+  </g>
+  <g transform="translate(870.00,300.00) rotate(-90) scale(6.0)">
+    <line x1="-12.5" y1="0" x2="-8.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.6" stroke-linecap="round"/>
+    <line x1="12.5" y1="0" x2="8.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.6" stroke-linecap="round"/>
+    <rect x="-8.0" y="-2.5" width="16.0" height="5.0" rx="1.0" ry="1.0" fill="url(#res_grad)" stroke="#5c2e0b" stroke-width="0.2"/>
+    <rect x="-5.0" y="-2.5" width="0.8" height="5.0" fill="#4e2c0e"/>
+    <rect x="-3.0" y="-2.5" width="0.8" height="5.0" fill="#000000"/>
+    <rect x="-1.0" y="-2.5" width="0.8" height="5.0" fill="#4e2c0e"/>
+    <rect x="3.0" y="-2.5" width="0.8" height="5.0" fill="#ffd700"/>
+    <text x="0" y="0.8" fill="#ffffff" font-family="Arial, sans-serif" font-size="1.8" font-weight="bold" text-anchor="middle" opacity="0.8">100E</text>
+  </g>
+  <g transform="translate(714.00,432.00) rotate(0) scale(6.0)">
+    <line x1="-12.5" y1="0" x2="-8.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.6" stroke-linecap="round"/>
+    <line x1="12.5" y1="0" x2="8.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.6" stroke-linecap="round"/>
+    <rect x="-8.0" y="-2.5" width="16.0" height="5.0" rx="1.0" ry="1.0" fill="url(#res_grad)" stroke="#5c2e0b" stroke-width="0.2"/>
+    <rect x="-5.0" y="-2.5" width="0.8" height="5.0" fill="#4e2c0e"/>
+    <rect x="-3.0" y="-2.5" width="0.8" height="5.0" fill="#000000"/>
+    <rect x="-1.0" y="-2.5" width="0.8" height="5.0" fill="#4e2c0e"/>
+    <rect x="3.0" y="-2.5" width="0.8" height="5.0" fill="#ffd700"/>
+    <text x="0" y="0.8" fill="#ffffff" font-family="Arial, sans-serif" font-size="1.8" font-weight="bold" text-anchor="middle" opacity="0.8">100E</text>
+  </g>
+  <g transform="translate(72.00,390.00) rotate(-90) scale(6.0)">
+    <line x1="-12.5" y1="0" x2="-8.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.6" stroke-linecap="round"/>
+    <line x1="12.5" y1="0" x2="8.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.6" stroke-linecap="round"/>
+    <rect x="-8.0" y="-2.5" width="16.0" height="5.0" rx="1.0" ry="1.0" fill="url(#res_grad)" stroke="#5c2e0b" stroke-width="0.2"/>
+    <rect x="-5.0" y="-2.5" width="0.8" height="5.0" fill="#4e2c0e"/>
+    <rect x="-3.0" y="-2.5" width="0.8" height="5.0" fill="#000000"/>
+    <rect x="-1.0" y="-2.5" width="0.8" height="5.0" fill="#4e2c0e"/>
+    <rect x="3.0" y="-2.5" width="0.8" height="5.0" fill="#ffd700"/>
+    <text x="0" y="0.8" fill="#ffffff" font-family="Arial, sans-serif" font-size="1.8" font-weight="bold" text-anchor="middle" opacity="0.8">100E</text>
+  </g>
+  <g transform="translate(228.00,390.00) rotate(-90) scale(6.0)">
+    <line x1="-12.5" y1="0" x2="-8.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.6" stroke-linecap="round"/>
+    <line x1="12.5" y1="0" x2="8.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.6" stroke-linecap="round"/>
+    <rect x="-8.0" y="-2.5" width="16.0" height="5.0" rx="1.0" ry="1.0" fill="url(#res_grad)" stroke="#5c2e0b" stroke-width="0.2"/>
+    <rect x="-5.0" y="-2.5" width="0.8" height="5.0" fill="#4e2c0e"/>
+    <rect x="-3.0" y="-2.5" width="0.8" height="5.0" fill="#000000"/>
+    <rect x="-1.0" y="-2.5" width="0.8" height="5.0" fill="#4e2c0e"/>
+    <rect x="3.0" y="-2.5" width="0.8" height="5.0" fill="#ffd700"/>
+    <text x="0" y="0.8" fill="#ffffff" font-family="Arial, sans-serif" font-size="1.8" font-weight="bold" text-anchor="middle" opacity="0.8">100E</text>
+  </g>
+  <g transform="translate(384.00,390.00) rotate(-90) scale(6.0)">
+    <line x1="-12.5" y1="0" x2="-8.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.6" stroke-linecap="round"/>
+    <line x1="12.5" y1="0" x2="8.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.6" stroke-linecap="round"/>
+    <rect x="-8.0" y="-2.5" width="16.0" height="5.0" rx="1.0" ry="1.0" fill="url(#res_grad)" stroke="#5c2e0b" stroke-width="0.2"/>
+    <rect x="-5.0" y="-2.5" width="0.8" height="5.0" fill="#4e2c0e"/>
+    <rect x="-3.0" y="-2.5" width="0.8" height="5.0" fill="#000000"/>
+    <rect x="-1.0" y="-2.5" width="0.8" height="5.0" fill="#4e2c0e"/>
+    <rect x="3.0" y="-2.5" width="0.8" height="5.0" fill="#ffd700"/>
+    <text x="0" y="0.8" fill="#ffffff" font-family="Arial, sans-serif" font-size="1.8" font-weight="bold" text-anchor="middle" opacity="0.8">100E</text>
+  </g>
+  <g transform="translate(630.00,90.00) rotate(-90) scale(6.0)">
+    <line x1="-15.0" y1="0" x2="-11.5" y2="0" stroke="url(#lead_grad)" stroke-width="0.8" stroke-linecap="round"/>
+    <line x1="15.0" y1="0" x2="11.5" y2="0" stroke="url(#lead_grad)" stroke-width="0.8" stroke-linecap="round"/>
+    <rect x="-11.5" y="-3.5" width="23.0" height="7.0" rx="1.0" ry="1.0" fill="url(#power_res_grad)" stroke="#4a0000" stroke-width="0.3"/>
+    <text x="0" y="1.2" fill="#ffffff" font-family="Arial, sans-serif" font-size="2.4" font-weight="bold" text-anchor="middle">100E 10W</text>
+  </g>
+  <g transform="translate(594.00,300.00) rotate(-90) scale(6.0)">
+    <line x1="-7.5" y1="0" x2="-5.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.8" stroke-linecap="round"/>
+    <line x1="7.5" y1="0" x2="5.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.8" stroke-linecap="round"/>
+    <rect x="-5.0" y="-2.5" width="10.0" height="5.0" rx="1.0" ry="1.0" fill="url(#diode_grad)" stroke="#000000" stroke-width="0.2"/>
+    <rect x="3.0" y="-2.5" width="1.0" height="5.0" fill="#dddddd"/>
+  </g>
+  <g transform="translate(636.00,300.00) rotate(-90) scale(6.0)">
+    <line x1="-7.5" y1="0" x2="-5.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.8" stroke-linecap="round"/>
+    <line x1="7.5" y1="0" x2="5.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.8" stroke-linecap="round"/>
+    <rect x="-5.0" y="-2.5" width="10.0" height="5.0" rx="1.0" ry="1.0" fill="url(#diode_grad)" stroke="#000000" stroke-width="0.2"/>
+    <rect x="3.0" y="-2.5" width="1.0" height="5.0" fill="#dddddd"/>
+  </g>
+  <g transform="translate(678.00,300.00) rotate(-90) scale(6.0)">
+    <line x1="-7.5" y1="0" x2="-5.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.8" stroke-linecap="round"/>
+    <line x1="7.5" y1="0" x2="5.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.8" stroke-linecap="round"/>
+    <rect x="-5.0" y="-2.5" width="10.0" height="5.0" rx="1.0" ry="1.0" fill="url(#diode_grad)" stroke="#000000" stroke-width="0.2"/>
+    <rect x="3.0" y="-2.5" width="1.0" height="5.0" fill="#dddddd"/>
+  </g>
+  <g transform="translate(720.00,300.00) rotate(-90) scale(6.0)">
+    <line x1="-7.5" y1="0" x2="-5.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.8" stroke-linecap="round"/>
+    <line x1="7.5" y1="0" x2="5.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.8" stroke-linecap="round"/>
+    <rect x="-5.0" y="-2.5" width="10.0" height="5.0" rx="1.0" ry="1.0" fill="url(#diode_grad)" stroke="#000000" stroke-width="0.2"/>
+    <rect x="3.0" y="-2.5" width="1.0" height="5.0" fill="#dddddd"/>
+  </g>
+  <g transform="translate(828.00,90.00) rotate(-90) scale(6.0)">
+    <line x1="-11.25" y1="0" x2="-10.0" y2="0" stroke="url(#lead_grad)" stroke-width="1.0" stroke-linecap="round"/>
+    <line x1="11.25" y1="0" x2="10.0" y2="0" stroke="url(#lead_grad)" stroke-width="1.0" stroke-linecap="round"/>
+    <rect x="-10.0" y="-4.0" width="3.0" height="8.0" rx="0.5" ry="0.5" fill="#222222" stroke="#000000" stroke-width="0.2"/>
+    <rect x="7.0" y="-4.0" width="3.0" height="8.0" rx="0.5" ry="0.5" fill="#222222" stroke="#000000" stroke-width="0.2"/>
+    <rect x="-7.0" y="-2.5" width="14.0" height="5.0" fill="#ffffff" opacity="0.35" stroke="#cccccc" stroke-width="0.2"/>
+    <rect x="-7.0" y="-2.5" width="2.5" height="5.0" fill="url(#metal_grad)"/>
+    <rect x="4.5" y="-2.5" width="2.5" height="5.0" fill="url(#metal_grad)"/>
+    <line x1="-4.5" y1="0" x2="4.5" y2="0" stroke="#ffd700" stroke-width="0.3"/>
+  </g>
+  <g transform="translate(450.00,540.00) rotate(0) scale(6.0)">
+    <rect x="-47.5" y="-6.0" width="95.0" height="12.0" fill="url(#term_grad)" stroke="#163a24" stroke-width="0.4" rx="1.0" ry="1.0"/>
+    <rect x="-44.64" y="-4.0" width="8.0" height="8.0" fill="#333333" rx="0.5" ry="0.5"/>
+    <circle cx="-40.64" cy="-1.0" r="3.0" fill="url(#metal_grad)" stroke="#444444" stroke-width="0.2"/>
+    <line x1="-42.64" y1="-1.0" x2="-38.64" y2="-1.0" stroke="#222222" stroke-width="0.6"/>
+    <rect x="-43.14" y="2.5" width="5.0" height="2.5" fill="#111111" rx="0.3" ry="0.3"/>
+    <rect x="-34.480000000000004" y="-4.0" width="8.0" height="8.0" fill="#333333" rx="0.5" ry="0.5"/>
+    <circle cx="-30.48" cy="-1.0" r="3.0" fill="url(#metal_grad)" stroke="#444444" stroke-width="0.2"/>
+    <line x1="-32.480000000000004" y1="-1.0" x2="-28.48" y2="-1.0" stroke="#222222" stroke-width="0.6"/>
+    <rect x="-32.980000000000004" y="2.5" width="5.0" height="2.5" fill="#111111" rx="0.3" ry="0.3"/>
+    <rect x="-24.32" y="-4.0" width="8.0" height="8.0" fill="#333333" rx="0.5" ry="0.5"/>
+    <circle cx="-20.32" cy="-1.0" r="3.0" fill="url(#metal_grad)" stroke="#444444" stroke-width="0.2"/>
+    <line x1="-22.32" y1="-1.0" x2="-18.32" y2="-1.0" stroke="#222222" stroke-width="0.6"/>
+    <rect x="-22.82" y="2.5" width="5.0" height="2.5" fill="#111111" rx="0.3" ry="0.3"/>
+    <rect x="-14.16" y="-4.0" width="8.0" height="8.0" fill="#333333" rx="0.5" ry="0.5"/>
+    <circle cx="-10.16" cy="-1.0" r="3.0" fill="url(#metal_grad)" stroke="#444444" stroke-width="0.2"/>
+    <line x1="-12.16" y1="-1.0" x2="-8.16" y2="-1.0" stroke="#222222" stroke-width="0.6"/>
+    <rect x="-12.66" y="2.5" width="5.0" height="2.5" fill="#111111" rx="0.3" ry="0.3"/>
+    <rect x="-4.0" y="-4.0" width="8.0" height="8.0" fill="#333333" rx="0.5" ry="0.5"/>
+    <circle cx="0.0" cy="-1.0" r="3.0" fill="url(#metal_grad)" stroke="#444444" stroke-width="0.2"/>
+    <line x1="-2.0" y1="-1.0" x2="2.0" y2="-1.0" stroke="#222222" stroke-width="0.6"/>
+    <rect x="-2.5" y="2.5" width="5.0" height="2.5" fill="#111111" rx="0.3" ry="0.3"/>
+    <rect x="6.16" y="-4.0" width="8.0" height="8.0" fill="#333333" rx="0.5" ry="0.5"/>
+    <circle cx="10.16" cy="-1.0" r="3.0" fill="url(#metal_grad)" stroke="#444444" stroke-width="0.2"/>
+    <line x1="8.16" y1="-1.0" x2="12.16" y2="-1.0" stroke="#222222" stroke-width="0.6"/>
+    <rect x="7.66" y="2.5" width="5.0" height="2.5" fill="#111111" rx="0.3" ry="0.3"/>
+    <rect x="16.32" y="-4.0" width="8.0" height="8.0" fill="#333333" rx="0.5" ry="0.5"/>
+    <circle cx="20.32" cy="-1.0" r="3.0" fill="url(#metal_grad)" stroke="#444444" stroke-width="0.2"/>
+    <line x1="18.32" y1="-1.0" x2="22.32" y2="-1.0" stroke="#222222" stroke-width="0.6"/>
+    <rect x="17.82" y="2.5" width="5.0" height="2.5" fill="#111111" rx="0.3" ry="0.3"/>
+    <rect x="26.48" y="-4.0" width="8.0" height="8.0" fill="#333333" rx="0.5" ry="0.5"/>
+    <circle cx="30.48" cy="-1.0" r="3.0" fill="url(#metal_grad)" stroke="#444444" stroke-width="0.2"/>
+    <line x1="28.48" y1="-1.0" x2="32.480000000000004" y2="-1.0" stroke="#222222" stroke-width="0.6"/>
+    <rect x="27.98" y="2.5" width="5.0" height="2.5" fill="#111111" rx="0.3" ry="0.3"/>
+    <rect x="36.64" y="-4.0" width="8.0" height="8.0" fill="#333333" rx="0.5" ry="0.5"/>
+    <circle cx="40.64" cy="-1.0" r="3.0" fill="url(#metal_grad)" stroke="#444444" stroke-width="0.2"/>
+    <line x1="38.64" y1="-1.0" x2="42.64" y2="-1.0" stroke="#222222" stroke-width="0.6"/>
+    <rect x="38.14" y="2.5" width="5.0" height="2.5" fill="#111111" rx="0.3" ry="0.3"/>
+  </g>
+  <g transform="translate(708.00,120.00) rotate(-90) scale(6.0)">
+    <line x1="-3.75" y1="0" x2="-2.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.6" stroke-linecap="round"/>
+    <line x1="3.75" y1="0" x2="2.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.6" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="6.0" fill="url(#mov_grad)" stroke="#e65100" stroke-width="0.3"/>
+    <ellipse cx="0" cy="0" rx="6.0" ry="1.5" fill="none" stroke="#e65100" stroke-width="0.2" opacity="0.5"/>
+  </g>
+  <g transform="translate(828.00,300.00) rotate(-90) scale(6.0)">
+    <line x1="-7.5" y1="0" x2="-5.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.8" stroke-linecap="round"/>
+    <line x1="7.5" y1="0" x2="5.0" y2="0" stroke="url(#lead_grad)" stroke-width="0.8" stroke-linecap="round"/>
+    <rect x="-5.0" y="-2.5" width="10.0" height="5.0" rx="1.0" ry="1.0" fill="url(#diode_grad)" stroke="#000000" stroke-width="0.2"/>
+    <rect x="-1.5" y="-2.5" width="0.5" height="5.0" fill="#ffffff"/>
+    <rect x="1.0" y="-2.5" width="0.5" height="5.0" fill="#ffffff"/>
+  </g>
+  <text x="450.00" y="576.00" fill="#ffffff" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" opacity="0.9">TOP LAYER (F.Cu) VIEW</text>
+  <!-- ========================================== -->
+  <!--     BACK VIEW (BOTTOM LAYER)       -->
+  <!-- ========================================== -->
+  <!-- Board Substrate -->
+  <rect x="990.00" y="0.00" width="900.00" height="600.00" fill="#1b382b" stroke="#254d3b" stroke-width="3.0" rx="18.0" ry="18.0"/>
+  <!-- B.Cu Copper Tracks -->
+  <path d="M 1446.00,345.00 L 1500.00,399.00 L 1500.00,480.00 L 1470.00,510.00 L 1440.00,510.00 L 1440.00,540.00" stroke="#ffd700" stroke-width="15.24" fill="none" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 1257.12,540.00 L 1257.12,510.00 L 1125.00,510.00 L 1110.00,495.00 L 1062.00,495.00 L 1062.00,465.00 L 1026.00,429.00 L 1026.00,231.00 L 1062.00,195.00" stroke="#ff3333" stroke-width="15.24" fill="none" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 1318.08,540.00 L 1318.08,486.00 L 1233.00,486.00 L 1218.00,471.00 L 1218.00,465.00 L 1194.00,441.00 L 1194.00,219.00 L 1218.00,195.00" stroke="#ff3333" stroke-width="15.24" fill="none" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 1379.04,540.00 L 1379.04,510.00 L 1374.00,504.96 L 1374.00,465.00 L 1350.00,441.00 L 1350.00,219.00 L 1374.00,195.00" stroke="#ff3333" stroke-width="15.24" fill="none" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 1062.00,45.00 L 1062.00,93.00 L 1134.00,165.00" stroke="#ffd700" stroke-width="4.57" fill="none" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 1218.00,45.00 L 1218.00,93.00 L 1290.00,165.00" stroke="#ffd700" stroke-width="4.57" fill="none" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 1374.00,45.00 L 1374.00,93.00 L 1446.00,165.00" stroke="#ffd700" stroke-width="4.57" fill="none" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 1622.88,540.00 L 1622.88,531.12 L 1605.00,513.24 L 1605.00,180.00 L 1620.00,180.00" stroke="#ff3333" stroke-width="4.57" fill="none" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 1818.00,22.50 L 1818.00,39.00 L 1563.00,39.00 L 1563.00,255.00 L 1584.00,255.00" stroke="#ff5555" stroke-width="4.57" fill="none" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 1770.00,45.00 L 1770.00,39.00" stroke="#ff5555" stroke-width="4.57" fill="none" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 1698.00,142.50 L 1719.00,121.50 L 1719.00,39.00" stroke="#ff5555" stroke-width="4.57" fill="none" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 1626.00,255.00 L 1653.00,228.00 L 1683.00,228.00 L 1710.00,255.00" stroke="#ff8c00" stroke-width="15.24" fill="none" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 1710.00,255.00 L 1752.00,297.00 L 1806.00,297.00 L 1818.00,285.00 L 1818.00,255.00 L 1860.00,255.00 L 1860.00,225.00" stroke="#ff8c00" stroke-width="15.24" fill="none" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 1668.00,345.00 L 1668.00,524.16 L 1683.84,540.00" stroke="#1e90ff" stroke-width="15.24" fill="none" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 1668.00,345.00 L 1695.00,372.00 L 1791.00,372.00 L 1818.00,345.00 L 1860.00,345.00 L 1860.00,375.00" stroke="#1e90ff" stroke-width="15.24" fill="none" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 1668.00,504.00 L 1659.00,504.00" stroke="#1e90ff" stroke-width="15.24" fill="none" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 1779.00,432.00 L 1779.00,474.00 L 1749.00,504.00" stroke="#32cd32" stroke-width="4.57" fill="none" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- B.Cu Copper Pads -->
+  <circle cx="1134.00" cy="165.00" r="9.00" fill="#d4af37" stroke="#ffd700" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1134.00" cy="75.00" r="9.00" fill="#d4af37" stroke="#ffd700" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1290.00" cy="165.00" r="9.00" fill="#d4af37" stroke="#ffd700" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1290.00" cy="75.00" r="9.00" fill="#d4af37" stroke="#ffd700" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1446.00" cy="165.00" r="9.00" fill="#d4af37" stroke="#ffd700" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1446.00" cy="75.00" r="9.00" fill="#d4af37" stroke="#ffd700" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1770.00" cy="255.00" r="9.00" fill="#d4af37" stroke="#ff7777" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1770.00" cy="345.00" r="9.00" fill="#d4af37" stroke="#ff5555" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1134.00" cy="435.00" r="9.00" fill="#d4af37" stroke="#ffd700" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1134.00" cy="345.00" r="9.00" fill="#d4af37" stroke="#ffd700" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1290.00" cy="435.00" r="9.00" fill="#d4af37" stroke="#ffd700" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1290.00" cy="345.00" r="9.00" fill="#d4af37" stroke="#ffd700" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1446.00" cy="435.00" r="9.00" fill="#d4af37" stroke="#ffd700" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1446.00" cy="345.00" r="9.00" fill="#d4af37" stroke="#ffd700" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1659.00" cy="504.00" r="9.00" fill="#d4af37" stroke="#1e90ff" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1749.00" cy="504.00" r="9.00" fill="#d4af37" stroke="#32cd32" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1062.00" cy="195.00" r="9.00" fill="#d4af37" stroke="#ff3333" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1062.00" cy="45.00" r="9.00" fill="#d4af37" stroke="#ffd700" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1218.00" cy="195.00" r="9.00" fill="#d4af37" stroke="#ff3333" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1218.00" cy="45.00" r="9.00" fill="#d4af37" stroke="#ffd700" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1374.00" cy="195.00" r="9.00" fill="#d4af37" stroke="#ff3333" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1374.00" cy="45.00" r="9.00" fill="#d4af37" stroke="#ffd700" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1770.00" cy="195.00" r="9.00" fill="#d4af37" stroke="#ff7777" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1770.00" cy="45.00" r="9.00" fill="#d4af37" stroke="#ff5555" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1860.00" cy="375.00" r="9.00" fill="#d4af37" stroke="#1e90ff" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1860.00" cy="225.00" r="9.00" fill="#d4af37" stroke="#ff8c00" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1629.00" cy="432.00" r="9.00" fill="#d4af37" stroke="#ff8c00" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1779.00" cy="432.00" r="9.00" fill="#d4af37" stroke="#32cd32" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1062.00" cy="465.00" r="9.00" fill="#d4af37" stroke="#ff3333" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1062.00" cy="315.00" r="9.00" fill="#d4af37" stroke="#ffd700" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1218.00" cy="465.00" r="9.00" fill="#d4af37" stroke="#ff3333" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1218.00" cy="315.00" r="9.00" fill="#d4af37" stroke="#ffd700" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1374.00" cy="465.00" r="9.00" fill="#d4af37" stroke="#ff3333" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1374.00" cy="315.00" r="9.00" fill="#d4af37" stroke="#ffd700" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1620.00" cy="180.00" r="10.50" fill="#d4af37" stroke="#ff3333" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1620.00" cy="0.00" r="10.50" fill="#d4af37" stroke="#ff5555" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1584.00" cy="345.00" r="9.00" fill="#d4af37" stroke="#1e90ff" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1584.00" cy="255.00" r="9.00" fill="#d4af37" stroke="#ff5555" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1626.00" cy="345.00" r="9.00" fill="#d4af37" stroke="#ff5555" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1626.00" cy="255.00" r="9.00" fill="#d4af37" stroke="#ff8c00" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1668.00" cy="345.00" r="9.00" fill="#d4af37" stroke="#1e90ff" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1668.00" cy="255.00" r="9.00" fill="#d4af37" stroke="#ff5555" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1710.00" cy="345.00" r="9.00" fill="#d4af37" stroke="#ff5555" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1710.00" cy="255.00" r="9.00" fill="#d4af37" stroke="#ff8c00" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1818.00" cy="157.50" r="10.50" fill="#d4af37" stroke="#ff3333" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1818.00" cy="22.50" r="10.50" fill="#d4af37" stroke="#ff5555" stroke-width="1.5" opacity="0.95"/>
+  <rect x="1184.76" y="528.60" width="22.80" height="22.80" fill="#d4af37" stroke="#ffd700" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1257.12" cy="540.00" r="11.40" fill="#d4af37" stroke="#ff3333" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1318.08" cy="540.00" r="11.40" fill="#d4af37" stroke="#ff3333" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1379.04" cy="540.00" r="11.40" fill="#d4af37" stroke="#ff3333" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1440.00" cy="540.00" r="11.40" fill="#d4af37" stroke="#ffd700" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1500.96" cy="540.00" r="11.40" fill="#d4af37" stroke="#ff8c00" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1561.92" cy="540.00" r="11.40" fill="#d4af37" stroke="#ff3333" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1622.88" cy="540.00" r="11.40" fill="#d4af37" stroke="#ff3333" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1683.84" cy="540.00" r="11.40" fill="#d4af37" stroke="#1e90ff" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1698.00" cy="142.50" r="7.20" fill="#d4af37" stroke="#ff5555" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1698.00" cy="97.50" r="7.20" fill="#d4af37" stroke="#ff5555" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1818.00" cy="345.00" r="9.00" fill="#d4af37" stroke="#1e90ff" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1818.00" cy="255.00" r="9.00" fill="#d4af37" stroke="#ff8c00" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1020.00" cy="570.00" r="12.60" fill="#d4af37" stroke="#888888" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1860.00" cy="570.00" r="12.60" fill="#d4af37" stroke="#888888" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1020.00" cy="30.00" r="12.60" fill="#d4af37" stroke="#888888" stroke-width="1.5" opacity="0.95"/>
+  <circle cx="1860.00" cy="30.00" r="12.60" fill="#d4af37" stroke="#888888" stroke-width="1.5" opacity="0.95"/>
+  <!-- B.Cu Silkscreen -->
+  <rect x="993.00" y="3.00" width="894.00" height="594.00" fill="none" stroke="#cccccc" stroke-width="1" opacity="0.7"/>
+  <path d="M 1173.00,174.00 L 1173.00,66.00 L 1095.00,66.00 L 1095.00,174.00 Z" fill="none" stroke="#cccccc" stroke-width="1.2" opacity="0.8"/>
+  <text x="1134.00" y="122.00" fill="#cccccc" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 1134.0 122.0)">C1</text>
+  <path d="M 1329.00,174.00 L 1329.00,66.00 L 1251.00,66.00 L 1251.00,174.00 Z" fill="none" stroke="#cccccc" stroke-width="1.2" opacity="0.8"/>
+  <text x="1290.00" y="122.00" fill="#cccccc" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 1290.0 122.0)">C2</text>
+  <path d="M 1485.00,174.00 L 1485.00,66.00 L 1407.00,66.00 L 1407.00,174.00 Z" fill="none" stroke="#cccccc" stroke-width="1.2" opacity="0.8"/>
+  <text x="1446.00" y="122.00" fill="#cccccc" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 1446.0 122.0)">C3</text>
+  <path d="M 1731.00,246.00 L 1731.00,354.00 L 1809.00,354.00 L 1809.00,246.00 Z" fill="none" stroke="#cccccc" stroke-width="1.2" opacity="0.8"/>
+  <text x="1770.00" y="302.00" fill="#cccccc" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-270 1770.0 302.0)">C4</text>
+  <path d="M 1173.00,444.00 L 1173.00,336.00 L 1095.00,336.00 L 1095.00,444.00 Z" fill="none" stroke="#cccccc" stroke-width="1.2" opacity="0.8"/>
+  <text x="1134.00" y="392.00" fill="#cccccc" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 1134.0 392.0)">C7</text>
+  <path d="M 1329.00,444.00 L 1329.00,336.00 L 1251.00,336.00 L 1251.00,444.00 Z" fill="none" stroke="#cccccc" stroke-width="1.2" opacity="0.8"/>
+  <text x="1290.00" y="392.00" fill="#cccccc" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 1290.0 392.0)">C8</text>
+  <path d="M 1485.00,444.00 L 1485.00,336.00 L 1407.00,336.00 L 1407.00,444.00 Z" fill="none" stroke="#cccccc" stroke-width="1.2" opacity="0.8"/>
+  <text x="1446.00" y="392.00" fill="#cccccc" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 1446.0 392.0)">C9</text>
+  <path d="M 1650.00,543.00 L 1758.00,543.00 L 1758.00,465.00 L 1650.00,465.00 Z" fill="none" stroke="#cccccc" stroke-width="1.2" opacity="0.8"/>
+  <text x="1704.00" y="506.00" fill="#cccccc" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95">C10</text>
+  <path d="M 1081.50,180.00 L 1081.50,60.00 L 1042.50,60.00 L 1042.50,180.00 Z" fill="none" stroke="#cccccc" stroke-width="1.2" opacity="0.8"/>
+  <text x="1062.00" y="122.00" fill="#cccccc" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 1062.0 122.0)">R1</text>
+  <path d="M 1237.50,180.00 L 1237.50,60.00 L 1198.50,60.00 L 1198.50,180.00 Z" fill="none" stroke="#cccccc" stroke-width="1.2" opacity="0.8"/>
+  <text x="1218.00" y="122.00" fill="#cccccc" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 1218.0 122.0)">R2</text>
+  <path d="M 1393.50,180.00 L 1393.50,60.00 L 1354.50,60.00 L 1354.50,180.00 Z" fill="none" stroke="#cccccc" stroke-width="1.2" opacity="0.8"/>
+  <text x="1374.00" y="122.00" fill="#cccccc" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 1374.0 122.0)">R3</text>
+  <path d="M 1789.50,180.00 L 1789.50,60.00 L 1750.50,60.00 L 1750.50,180.00 Z" fill="none" stroke="#cccccc" stroke-width="1.2" opacity="0.8"/>
+  <text x="1770.00" y="122.00" fill="#cccccc" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 1770.0 122.0)">R4</text>
+  <path d="M 1879.50,360.00 L 1879.50,240.00 L 1840.50,240.00 L 1840.50,360.00 Z" fill="none" stroke="#cccccc" stroke-width="1.2" opacity="0.8"/>
+  <text x="1860.00" y="302.00" fill="#cccccc" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 1860.0 302.0)">R5</text>
+  <path d="M 1644.00,451.50 L 1764.00,451.50 L 1764.00,412.50 L 1644.00,412.50 Z" fill="none" stroke="#cccccc" stroke-width="1.2" opacity="0.8"/>
+  <text x="1704.00" y="434.00" fill="#cccccc" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95">R6</text>
+  <path d="M 1081.50,450.00 L 1081.50,330.00 L 1042.50,330.00 L 1042.50,450.00 Z" fill="none" stroke="#cccccc" stroke-width="1.2" opacity="0.8"/>
+  <text x="1062.00" y="392.00" fill="#cccccc" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 1062.0 392.0)">R8</text>
+  <path d="M 1237.50,450.00 L 1237.50,330.00 L 1198.50,330.00 L 1198.50,450.00 Z" fill="none" stroke="#cccccc" stroke-width="1.2" opacity="0.8"/>
+  <text x="1218.00" y="392.00" fill="#cccccc" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 1218.0 392.0)">R9</text>
+  <path d="M 1393.50,450.00 L 1393.50,330.00 L 1354.50,330.00 L 1354.50,450.00 Z" fill="none" stroke="#cccccc" stroke-width="1.2" opacity="0.8"/>
+  <text x="1374.00" y="392.00" fill="#cccccc" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 1374.0 392.0)">R10</text>
+  <path d="M 1647.00,165.00 L 1647.00,15.00 L 1593.00,15.00 L 1593.00,165.00 Z" fill="none" stroke="#cccccc" stroke-width="1.2" opacity="0.8"/>
+  <text x="1620.00" y="92.00" fill="#cccccc" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 1620.0 92.0)">R7</text>
+  <path d="M 1602.00,330.00 L 1602.00,270.00 L 1566.00,270.00 L 1566.00,330.00 Z" fill="none" stroke="#cccccc" stroke-width="1.2" opacity="0.8"/>
+  <line x1="1602.00" y1="282.00" x2="1566.00" y2="282.00" stroke="#cccccc" stroke-width="1.5" opacity="0.9"/>
+  <text x="1584.00" y="302.00" fill="#cccccc" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 1584.0 302.0)">D1</text>
+  <path d="M 1644.00,330.00 L 1644.00,270.00 L 1608.00,270.00 L 1608.00,330.00 Z" fill="none" stroke="#cccccc" stroke-width="1.2" opacity="0.8"/>
+  <line x1="1644.00" y1="282.00" x2="1608.00" y2="282.00" stroke="#cccccc" stroke-width="1.5" opacity="0.9"/>
+  <text x="1626.00" y="302.00" fill="#cccccc" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 1626.0 302.0)">D2</text>
+  <path d="M 1686.00,330.00 L 1686.00,270.00 L 1650.00,270.00 L 1650.00,330.00 Z" fill="none" stroke="#cccccc" stroke-width="1.2" opacity="0.8"/>
+  <line x1="1686.00" y1="282.00" x2="1650.00" y2="282.00" stroke="#cccccc" stroke-width="1.5" opacity="0.9"/>
+  <text x="1668.00" y="302.00" fill="#cccccc" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 1668.0 302.0)">D3</text>
+  <path d="M 1728.00,330.00 L 1728.00,270.00 L 1692.00,270.00 L 1692.00,330.00 Z" fill="none" stroke="#cccccc" stroke-width="1.2" opacity="0.8"/>
+  <line x1="1728.00" y1="282.00" x2="1692.00" y2="282.00" stroke="#cccccc" stroke-width="1.5" opacity="0.9"/>
+  <text x="1710.00" y="302.00" fill="#cccccc" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 1710.0 302.0)">D4</text>
+  <path d="M 1845.00,165.00 L 1845.00,15.00 L 1791.00,15.00 L 1791.00,165.00 Z" fill="none" stroke="#cccccc" stroke-width="1.2" opacity="0.8"/>
+  <text x="1818.00" y="92.00" fill="#cccccc" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 1818.0 92.0)">F1</text>
+  <path d="M 1155.00,576.00 L 1725.00,576.00 L 1725.00,504.00 L 1155.00,504.00 Z" fill="none" stroke="#cccccc" stroke-width="1.2" opacity="0.8"/>
+  <text x="1440.00" y="542.00" fill="#cccccc" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95">TB1</text>
+  <path d="M 1713.00,168.00 L 1713.00,72.00 L 1683.00,72.00 L 1683.00,168.00 Z" fill="none" stroke="#cccccc" stroke-width="1.2" opacity="0.8"/>
+  <text x="1698.00" y="122.00" fill="#cccccc" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 1698.0 122.0)">MOV1</text>
+  <path d="M 1836.00,330.00 L 1836.00,270.00 L 1800.00,270.00 L 1800.00,330.00 Z" fill="none" stroke="#cccccc" stroke-width="1.2" opacity="0.8"/>
+  <text x="1818.00" y="302.00" fill="#cccccc" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" text-anchor="middle" opacity="0.95" transform="rotate(-90 1818.0 302.0)">TVS1</text>
+  <text x="1196.16" y="504.00" fill="#cccccc" font-family="Arial, sans-serif" font-size="7.0" font-weight="bold" text-anchor="middle" opacity="0.9">A</text>
+  <text x="1257.12" y="504.00" fill="#cccccc" font-family="Arial, sans-serif" font-size="7.0" font-weight="bold" text-anchor="middle" opacity="0.9">R</text>
+  <text x="1318.08" y="504.00" fill="#cccccc" font-family="Arial, sans-serif" font-size="7.0" font-weight="bold" text-anchor="middle" opacity="0.9">Y</text>
+  <text x="1379.04" y="504.00" fill="#cccccc" font-family="Arial, sans-serif" font-size="7.0" font-weight="bold" text-anchor="middle" opacity="0.9">B</text>
+  <text x="1440.00" y="504.00" fill="#cccccc" font-family="Arial, sans-serif" font-size="7.0" font-weight="bold" text-anchor="middle" opacity="0.9">AA</text>
+  <text x="1500.96" y="504.00" fill="#cccccc" font-family="Arial, sans-serif" font-size="7.0" font-weight="bold" text-anchor="middle" opacity="0.9">F</text>
+  <text x="1561.92" y="504.00" fill="#cccccc" font-family="Arial, sans-serif" font-size="7.0" font-weight="bold" text-anchor="middle" opacity="0.9">L</text>
+  <text x="1622.88" y="504.00" fill="#cccccc" font-family="Arial, sans-serif" font-size="7.0" font-weight="bold" text-anchor="middle" opacity="0.9">N</text>
+  <text x="1683.84" y="504.00" fill="#cccccc" font-family="Arial, sans-serif" font-size="7.0" font-weight="bold" text-anchor="middle" opacity="0.9">FF</text>
+  <!-- B.Cu Drill Holes -->
+  <circle cx="1020.00" cy="570.00" r="9.60" fill="#000000" stroke="#cccccc" stroke-width="0.5"/>
+  <circle cx="1860.00" cy="570.00" r="9.60" fill="#000000" stroke="#cccccc" stroke-width="0.5"/>
+  <circle cx="1020.00" cy="30.00" r="9.60" fill="#000000" stroke="#cccccc" stroke-width="0.5"/>
+  <circle cx="1860.00" cy="30.00" r="9.60" fill="#000000" stroke="#cccccc" stroke-width="0.5"/>
+  <circle cx="1134.00" cy="165.00" r="3.60" fill="#000000"/>
+  <circle cx="1134.00" cy="75.00" r="3.60" fill="#000000"/>
+  <circle cx="1290.00" cy="165.00" r="3.60" fill="#000000"/>
+  <circle cx="1290.00" cy="75.00" r="3.60" fill="#000000"/>
+  <circle cx="1446.00" cy="165.00" r="3.60" fill="#000000"/>
+  <circle cx="1446.00" cy="75.00" r="3.60" fill="#000000"/>
+  <circle cx="1770.00" cy="255.00" r="3.60" fill="#000000"/>
+  <circle cx="1770.00" cy="345.00" r="3.60" fill="#000000"/>
+  <circle cx="1134.00" cy="435.00" r="3.60" fill="#000000"/>
+  <circle cx="1134.00" cy="345.00" r="3.60" fill="#000000"/>
+  <circle cx="1290.00" cy="435.00" r="3.60" fill="#000000"/>
+  <circle cx="1290.00" cy="345.00" r="3.60" fill="#000000"/>
+  <circle cx="1446.00" cy="435.00" r="3.60" fill="#000000"/>
+  <circle cx="1446.00" cy="345.00" r="3.60" fill="#000000"/>
+  <circle cx="1659.00" cy="504.00" r="3.60" fill="#000000"/>
+  <circle cx="1749.00" cy="504.00" r="3.60" fill="#000000"/>
+  <circle cx="1062.00" cy="195.00" r="3.60" fill="#000000"/>
+  <circle cx="1062.00" cy="45.00" r="3.60" fill="#000000"/>
+  <circle cx="1218.00" cy="195.00" r="3.60" fill="#000000"/>
+  <circle cx="1218.00" cy="45.00" r="3.60" fill="#000000"/>
+  <circle cx="1374.00" cy="195.00" r="3.60" fill="#000000"/>
+  <circle cx="1374.00" cy="45.00" r="3.60" fill="#000000"/>
+  <circle cx="1770.00" cy="195.00" r="3.60" fill="#000000"/>
+  <circle cx="1770.00" cy="45.00" r="3.60" fill="#000000"/>
+  <circle cx="1860.00" cy="375.00" r="3.60" fill="#000000"/>
+  <circle cx="1860.00" cy="225.00" r="3.60" fill="#000000"/>
+  <circle cx="1629.00" cy="432.00" r="3.60" fill="#000000"/>
+  <circle cx="1779.00" cy="432.00" r="3.60" fill="#000000"/>
+  <circle cx="1062.00" cy="465.00" r="3.60" fill="#000000"/>
+  <circle cx="1062.00" cy="315.00" r="3.60" fill="#000000"/>
+  <circle cx="1218.00" cy="465.00" r="3.60" fill="#000000"/>
+  <circle cx="1218.00" cy="315.00" r="3.60" fill="#000000"/>
+  <circle cx="1374.00" cy="465.00" r="3.60" fill="#000000"/>
+  <circle cx="1374.00" cy="315.00" r="3.60" fill="#000000"/>
+  <circle cx="1620.00" cy="180.00" r="4.20" fill="#000000"/>
+  <circle cx="1620.00" cy="0.00" r="4.20" fill="#000000"/>
+  <circle cx="1584.00" cy="345.00" r="3.60" fill="#000000"/>
+  <circle cx="1584.00" cy="255.00" r="3.60" fill="#000000"/>
+  <circle cx="1626.00" cy="345.00" r="3.60" fill="#000000"/>
+  <circle cx="1626.00" cy="255.00" r="3.60" fill="#000000"/>
+  <circle cx="1668.00" cy="345.00" r="3.60" fill="#000000"/>
+  <circle cx="1668.00" cy="255.00" r="3.60" fill="#000000"/>
+  <circle cx="1710.00" cy="345.00" r="3.60" fill="#000000"/>
+  <circle cx="1710.00" cy="255.00" r="3.60" fill="#000000"/>
+  <circle cx="1818.00" cy="157.50" r="4.50" fill="#000000"/>
+  <circle cx="1818.00" cy="22.50" r="4.50" fill="#000000"/>
+  <circle cx="1196.16" cy="540.00" r="4.80" fill="#000000"/>
+  <circle cx="1257.12" cy="540.00" r="4.80" fill="#000000"/>
+  <circle cx="1318.08" cy="540.00" r="4.80" fill="#000000"/>
+  <circle cx="1379.04" cy="540.00" r="4.80" fill="#000000"/>
+  <circle cx="1440.00" cy="540.00" r="4.80" fill="#000000"/>
+  <circle cx="1500.96" cy="540.00" r="4.80" fill="#000000"/>
+  <circle cx="1561.92" cy="540.00" r="4.80" fill="#000000"/>
+  <circle cx="1622.88" cy="540.00" r="4.80" fill="#000000"/>
+  <circle cx="1683.84" cy="540.00" r="4.80" fill="#000000"/>
+  <circle cx="1698.00" cy="142.50" r="3.00" fill="#000000"/>
+  <circle cx="1698.00" cy="97.50" r="3.00" fill="#000000"/>
+  <circle cx="1818.00" cy="345.00" r="3.60" fill="#000000"/>
+  <circle cx="1818.00" cy="255.00" r="3.60" fill="#000000"/>
+  <text x="1440.00" y="576.00" fill="#ffffff" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" opacity="0.9">BOTTOM LAYER (B.Cu) VIEW</text>
+</svg>

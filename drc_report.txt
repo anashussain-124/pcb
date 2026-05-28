@@ -1,0 +1,11 @@
+=========================================
+Running Design Rules Check (DRC)...
+=========================================
+  [OK] Annular ring widths comply with manufacturing limits.
+  [OK] Track widths are compliant with current ratings.
+  [OK] Pad-to-pad clearances and HV creepages are compliant.
+  [OK] Pad-to-trace clearances and HV creepages are compliant.
+  [OK] Trace-to-trace clearances and HV creepages are compliant.
+
+DRC Status: SUCCESS
+
